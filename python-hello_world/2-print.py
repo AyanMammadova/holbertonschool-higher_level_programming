@@ -1,2 +1,4 @@
 #!/usr/bin/python3
-print('"Programming is like building a multilingual puzzle')
+number = 3.14159
+floatnum=float(number,2)
+print(f"Float: {floatnum}")
