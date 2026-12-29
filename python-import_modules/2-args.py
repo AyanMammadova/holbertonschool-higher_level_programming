@@ -6,7 +6,7 @@ if __name__ == "__main__":
     if leng > 1:
         print(f"{leng} arguments:")
         for i in range(1, leng+1):
-            print(f"{i}: {argv[i]} ")
+            print(f"{i}: {argv[i]}")
     elif leng==1:
         print(f"{leng} argument:")
         print(f"{leng}: {argv[1]}")
