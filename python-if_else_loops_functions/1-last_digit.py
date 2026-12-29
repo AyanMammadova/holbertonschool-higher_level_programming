@@ -1,13 +1,13 @@
 #!/usr/bin/python3
 import random
 number = random.randint(-10000, 10000)
-n=number%10
-# if int(str(number)[-1])==0:
-#     n=0
-# elif number>0:
-#     n=int(str(number)[-1])
-# else:
-#     n=int("-"+str(number)[-1])
+n=0
+if number%10==0:
+    n=0
+elif number>0:
+    n=number%10
+else:
+    n=0-(0-number)%10
 
 if n>5:
     print(f"Last digit of {number} is {n} and is greater than 5")
