@@ -4,7 +4,3 @@ def islower(c):
         return True
     else:
         return False
-
-
-x = "4"
-print(islower(x))
