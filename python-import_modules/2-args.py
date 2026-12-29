@@ -9,7 +9,7 @@ if __name__ == "__main__":
             print(f"{i} : {argv[i-1]} ")
     elif leng==1:
         print(f"{leng} argument:")
-        print(f"1 : {argv[1]}")
+        print(f"{leng} : {argv[1]}")
     else:
         print(f"{leng} arguments.")
     
