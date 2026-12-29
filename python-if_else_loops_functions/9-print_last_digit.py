@@ -1,6 +1,8 @@
 #!/usr/bin/python3
 def print_last_digit(number):
     if number > 0:
-        print(number % 10)
+        n = number % 10
+        return n
     else:
-        print((0 - number) % 10)
+        n = (0 - number) % 10
+        return n
