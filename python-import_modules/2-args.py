@@ -7,5 +7,5 @@ if __name__ == "__main__":
         print(f"{leng} arguments")
     else:
         print(f"{leng} argument")
-    for i in (1, leng):
+    for i in range(1, leng):
         print(f"{i} : {argv[i-1]} ")
