@@ -2,7 +2,7 @@
 from sys import argv
 
 if __name__ == "__main__":
-    leng = len(argv)
+    leng = len(argv)-1
     if leng > 1:
         print(f"{leng} arguments")
     else:
