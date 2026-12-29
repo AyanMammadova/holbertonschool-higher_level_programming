@@ -8,6 +8,3 @@ def uppercase(word):
         else:
             new_list.append(i)
     print(" ".join(new_list))
-
-
-uppercase("Holberton School, 98 battery street")
