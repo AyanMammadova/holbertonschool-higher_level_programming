@@ -2,4 +2,4 @@
 for i in range(0, 10):
     for j in range(0, 10):
         if i != j and i < j:
-            print(f"{int("{}{}".format(i, j)):02d}", end=", ")
+            print(f"{"{}{}".format(i, j)}", end=", ")
