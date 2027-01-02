@@ -2,8 +2,5 @@
 def print_matrix_integer(matrix=[[]]):
     for row in matrix:
         for i in row:
-            print("{:d}".format(i),end="" if i==row[-1] else " ")
+            print("{:d}".format(i), end="" if i == row[-1] else " ")
         print("")
-
-
-print_matrix_integer([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
