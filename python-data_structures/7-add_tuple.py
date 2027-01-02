@@ -10,8 +10,6 @@ def add_tuple(tuple_a=(), tuple_b=()):
         list_a.append(0)
     elif len(tuple_b) < 2:
         list_b.append(0)
-    else:
-        print("hesne")
     listimiz.append(list_a[0] + list_b[0])
     listimiz.append(list_a[1] + list_b[1])
     return tuple(listimiz)
