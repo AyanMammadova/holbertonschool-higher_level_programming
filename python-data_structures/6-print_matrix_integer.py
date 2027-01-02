@@ -2,7 +2,7 @@
 def print_matrix_integer(matrix=[[]]):
     for row in matrix:
         for i in row:
-            print(i, end=" ")
+            print("{} ".format(i),end="")
         print("")
 
 
