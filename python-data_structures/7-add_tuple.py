@@ -14,4 +14,4 @@ def add_tuple(tuple_a=(), tuple_b=()):
         print("hesne")
     listimiz.append(list_a[0] + list_b[0])
     listimiz.append(list_a[1] + list_b[1])
-    return listimiz
+    return tuple(listimiz)
